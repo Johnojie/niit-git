@@ -1,0 +1,31 @@
+C:\Users\Hp\Desktop\git>git -v
+git version 2.47.0.windows.2
+
+C:\Users\Hp\Desktop\git>git init
+Initialized empty Git repository in C:/Users/Hp/Desktop/git/.git/
+
+C:\Users\Hp\Desktop\git>git add t1.tst
+
+C:\Users\Hp\Desktop\git>git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+
+C:\Users\Hp\Desktop\git>git commit =m "f1 added" 
+error: pathspec '=m' did not match any file(s) known to git
+error: pathspec 'f1 added' did not match any file(s) known to git
+
+C:\Users\Hp\Desktop\git>git commit -m "f1 added 
+[master (root-commit) f9b862b] f1 added
+ 1 file changed, 1 insertion(+)
+ create mode 100644 t1.tst
+
+C:\Users\Hp\Desktop\git> git log
+commit f9b862b6429c34e07b99544d055e3ea8bfc6ee5a (HEAD -> master)
+Author: Johnojie <ej274671@gmail.com>
+Date:   Mon Jul 28 06:20:52 2025 -0400
+
+    f1 added
+
+C:\Users\Hp\Desktop\git>
